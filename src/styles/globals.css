@@ -1,0 +1,56 @@
+/* Imports */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+    /* Font setup */
+    html {
+        font-family: theme('fontFamily.sans');
+        font-size: 16px;
+        line-height: 1.5;
+        /* Font rendering */
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Full height */
+    body {
+        min-height: 100vh;
+        margin: 0;
+        overflow-x: hidden;
+        /* No X scroll */
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: theme('colors.primary.300');
+        border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: theme('colors.gray.100');
+    }
+}
+
+/* Components */
+@layer components {
+
+    /* Dashboard layout */
+    .dashboard-grid {
+        display: grid;
+        grid-template-rows: auto 1fr;
+        height: 100vh;
+    }
+
+    /* Auth form */
+    .form-card {
+        @apply p-8 bg-white shadow-xl rounded-xl max-w-md w-full;
+    }
+}

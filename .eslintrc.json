@@ -1,0 +1,34 @@
+{
+  "extends": "next/core-web-vitals",
+  "rules": {
+    // Custom rules for a professional team environment
+    "react/jsx-key": "error",
+    "react/no-unescaped-entities": "off",
+    "indent": "off",
+    
+    // Enforce consistent component naming (e.g., PascalCase)
+    "react/display-name": "off",
+    
+    // Enforce stricter imports for module resolution
+    "import/order": [
+      "error",
+      {
+        "groups": ["builtin", "external", "internal", "parent", "sibling", "index"],
+        "pathGroups": [
+          {
+            "pattern": "@/**",
+            "group": "internal"
+          }
+        ],
+        "newlines-between": "always",
+        "alphabetize": {
+          "order": "asc",
+          "caseInsensitive": true
+        }
+      }
+    ],
+    "no-console": ["warn", { "allow": ["warn", "error"] }]
+  }
+}
+
+// We've finalized the ESLint configuration. The next file is the **Prettier Configuration** (`.prettierrc`), which handles code formatting style. Shall we implement that now?

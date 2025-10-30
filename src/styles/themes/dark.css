@@ -1,0 +1,14 @@
+/**
+ * Dark Theme Stylesheet
+ *
+ * The core dark theme variables are defined in 'src/styles/variables.css'
+ * under the '.dark' selector.
+ *
+ * This file can be used for any dark-theme-specific overrides
+ * that shouldn't be in the main variables file.
+ */
+
+@layer base {
+  /* No overrides needed by default */
+}
+

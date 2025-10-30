@@ -1,0 +1,87 @@
+/**
+ * CSS Custom Properties (Variables)
+ *
+ * This file defines the core design tokens for the application.
+ * These are used by Tailwind (see tailwind.config.ts) and by the
+ * light/dark theme CSS files.
+ */
+
+@layer base {
+  :root {
+    /* Base Colors (Light Theme) */
+    --background: 0 0% 100%; /* White */
+    --foreground: 222 47% 11%; /* Dark Gray */
+
+    /* Primary/Brand Colors */
+    --primary: 221 83% 53%; /* Blue-600 */
+    --primary-foreground: 0 0% 100%; /* White */
+    
+    /* Secondary Colors */
+    --secondary: 241 4% 96%; /* Gray-100 */
+    --secondary-foreground: 222 47% 11%; /* Dark Gray */
+
+    /* Card/Modal Background */
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    /* Borders and Dividers */
+    --border: 214 32% 91%; /* Gray-200 */
+    
+    /* Input Fields */
+    --input: 214 32% 91%; /* Gray-200 */
+
+    /* Destructive/Error Colors */
+    --destructive: 0 84% 60%; /* Red-600 */
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success Colors */
+    --success: 142 76% 36%; /* Green-600 */
+    --success-foreground: 0 0% 100%;
+
+    /* Ring/Focus Color */
+    --ring: 217 91% 60%; /* Blue-500 */
+
+    /* Layout Properties */
+    --radius: 0.5rem; /* 8px */
+    --header-height: 4rem; /* 64px */
+  }
+
+  /*
+   * Dark Theme Definition
+   * This class will be applied to the <html> element to switch themes.
+   */
+  .dark {
+    /* Base Colors (Dark Theme) */
+    --background: 222 47% 11%; /* Dark Gray */
+    --foreground: 0 0% 98%; /* Near White */
+
+    /* Primary/Brand Colors */
+    --primary: 217 91% 60%; /* Blue-500 */
+    --primary-foreground: 0 0% 100%;
+    
+    /* Secondary Colors */
+    --secondary: 215 28% 17%; /* Dark Gray (lighter) */
+    --secondary-foreground: 0 0% 98%;
+
+    /* Card/Modal Background */
+    --card: 222 47% 11%;
+    --card-foreground: 0 0% 98%;
+
+    /* Borders and Dividers */
+    --border: 215 28% 17%;
+    
+    /* Input Fields */
+    --input: 215 28% 17%;
+
+    /* Destructive/Error Colors */
+    --destructive: 0 72% 51%; /* Red-500 */
+    --destructive-foreground: 0 0% 100%;
+
+    /* Success Colors */
+    --success: 142 60% 40%; /* Green-500 */
+    --success-foreground: 0 0% 100%;
+    
+    /* Ring/Focus Color */
+    --ring: 217 91% 60%;
+  }
+}

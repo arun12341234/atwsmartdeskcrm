@@ -1,0 +1,20 @@
+# --- SmartDesk CRM robots.txt ---
+# See https://www.robotstxt.org/robotstxt.html for syntax
+
+User-agent: *
+
+# Allow crawling of the main landing page
+Allow: /
+
+# Disallow crawling of all application-specific routes
+Disallow: /dashboard/
+Disallow: /customers/
+Disallow: /conversations/
+Disallow: /analytics/
+Disallow: /workflows/
+Disallow: /settings/
+Disallow: /login
+Disallow: /register
+
+# (Optional) Specify the location of the sitemap
+# Sitemap: https://www.smartdesk.com/sitemap.xml

@@ -1,0 +1,13 @@
+/**
+ * Light Theme Stylesheet
+ *
+ * The core light theme variables are defined in 'src/styles/variables.css'
+ * under the ':root' selector.
+ *
+ * This file can be used for any light-theme-specific overrides
+ * that shouldn't be in the main variables file.
+ */
+
+@layer base {
+  /* No overrides needed by default */
+}
